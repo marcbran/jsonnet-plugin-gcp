@@ -72,8 +72,8 @@ github.com/lufia/plan9stats v0.0.0-20260330125221-c963978e514e h1:Q6MvJtQK/iRcRt
 github.com/lufia/plan9stats v0.0.0-20260330125221-c963978e514e/go.mod h1:autxFIvghDt3jPTLoqZ9OZ7s9qTGNAWmYCjVFWPX/zg=
 github.com/magiconair/properties v1.8.10 h1:s31yESBquKXCV9a/ScB3ESkOjUYYv+X0rg8SYxI99mE=
 github.com/magiconair/properties v1.8.10/go.mod h1:Dhd985XPs7jluiymwWYZ0G4Z61jb3vdS329zhj2hYo0=
-github.com/marcbran/jpoet v0.29.0 h1:5rpwYDjyAzel8wI5UZgsRgSmkW+Yh4QnHgDq8rLTS68=
-github.com/marcbran/jpoet v0.29.0/go.mod h1:A5vaTnSDQcU3rdRGj95hT+TNWUBqgFpPOAn2a5dTfB8=
+github.com/marcbran/jpoet v0.30.0 h1:e96Hg8cBeCsd+f8bFIN1YrNwoft2YEJiWZ6EDP9aWD0=
+github.com/marcbran/jpoet v0.30.0/go.mod h1:A5vaTnSDQcU3rdRGj95hT+TNWUBqgFpPOAn2a5dTfB8=
 github.com/marcbran/jsonnet-plugin-jsonnet v0.4.0 h1:Xzveh7lPmj17AeuYGKbRermHJKbtVBEUx96zuOn2Suw=
 github.com/marcbran/jsonnet-plugin-jsonnet v0.4.0/go.mod h1:NW7wesnakgGCAgf0VYSHV5SBhMIbioHsG5IdubkyJe0=
 github.com/mattn/go-colorable v0.1.9/go.mod h1:u6P/XSegPjTcexA+o6vUJrdnUu04hMope9wVRipJSqc=

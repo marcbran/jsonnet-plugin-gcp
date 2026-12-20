@@ -3,7 +3,7 @@ module github.com/marcbran/jsonnet-plugin-gcp
 go 1.26.0
 
 require (
-	github.com/marcbran/jpoet v0.29.0
+	github.com/marcbran/jpoet v0.30.0
 	github.com/marcbran/jsonnet-plugin-jsonnet v0.4.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
